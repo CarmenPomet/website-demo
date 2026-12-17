@@ -323,18 +323,7 @@ header {
   --h1: 0;  --s1: 58%; --l1: 79%;
   --txt: #fff;
 }
-/* ORANGE */
-.events-table tbody tr:nth-child(n+11):nth-child(-n+20) {
-  --h0: 28; --s0: 82%; --l0: 62%;
-  --h1: 28; --s1: 60%; --l1: 78%;
-  --txt: #fff;
-}
-/* YELLOW */
-.events-table tbody tr:nth-child(n+21):nth-child(-n+30) {
-  --h0: 50; --s0: 76%; --l0: 61%;
-  --h1: 50; --s1: 54%; --l1: 77%;
-  --txt: #111;
-}
+
 /* GREEN */
 .events-table tbody tr:nth-child(n+31):nth-child(-n+40) {
   --h0: 148; --s0: 70%; --l0: 52%;
@@ -377,11 +366,7 @@ header {
   --h1: 345; --s1: 56%; --l1: 80%;
   --txt: #fff;
 }
-/* WHITE */
-.events-table tbody tr:nth-child(100) > * {
-  background-color: hsl(0 0% 100%);
-  color: #111;
-}
+
 
 .col-date     { width: 18%; }
 .col-location { width: 27%; }
