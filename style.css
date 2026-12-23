@@ -31,7 +31,8 @@
     --ls-wide: .12em;
   
     /* marquee */
-    --scroll-duration: 30s; /* Adjust speed of the marquee */
+    --scroll-duration: 15s;
+    --marquee-bg: rgba(217, 224, 230, 0.836);
   }
   
   /* ===== GLOBAL ===== */
@@ -65,13 +66,25 @@
       text-decoration: none;
       opacity: 0.8;
     }
+    
+  header {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
 
   h1 {
     font-family: var(--font-heading);
     font-weight: var(--w-extrabold);
     font-size: var(--fs-3);
+    line-height: 1;
     text-align: center;
-    margin: 2rem 0;
+    margin: 1rem 0;
+  }
+
+  hr {
+    height: 10px;
+    background-color: rgb(254, 251, 251);
+    border-color: brown;
   }
   h2 {
     font-family: var( --font-mono);
@@ -106,34 +119,46 @@
     font-family: var(--font-mono);
     font-variant-ligatures: none;
     font-size: var(--fs-2);
-    color: #514a4a;
+    color: var(--fg);
   }
   
     /* ===== MARQUEE ===== */
   .marquee-container {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
     overflow: hidden;
     white-space: nowrap;
-    display: block;
-    position: relative;
-    border-top: .5ch solid var(--muted);
-    border-bottom: 0.5ch solid var(--muted);
-    padding: 2rem 0;
-    margin-bottom: 5rem;
-    }
+    padding: 1rem 0;
+    background-color: rgba(157, 138, 138, 0.136);
+    border-top: 1px solid var(--muted);
+    border-bottom: 1px solid var(--muted);
+  }
+
   .marquee-content {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    width: max-content;
     white-space: nowrap;
     will-change: transform;
     animation: scroll var(--scroll-duration) linear infinite;
     font-size: 2.5rem;
-    padding-left: var(--padx); /* ADD THIS LINE to align the start point */
+    line-height: 1.2;
+    background-color: var(--marquee-bg);
   }
+
+  .marquee-content a,
+  .marquee-content .dot {
+    color: #0d0d0d;
+  }
+
   .marquee-container:hover .marquee-content {
     animation-play-state: paused;
   }
   .marquee-content a,
   .marquee-content .dot {
-    margin: 0 2rem;
+    margin: 0 1rem;
     font-weight: var(--w-medium);
     font-family: var(--font-heading);
   }
@@ -408,4 +433,16 @@ header {
   .col-location::before { content: 'Location:'; }
   .col-what::before     { content: 'What:'; }
   .col-who::before      { content: 'Instruments:'; }
+}
+
+#sig a:visited {
+  color: rgb(251, 5, 242);
+}
+
+#sig a:hover {
+  color: rgb(10, 248, 153);
+}
+
+#sig a:active {
+  color: rgb(228, 221, 221);
 }
