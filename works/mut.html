@@ -1,103 +1,46 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>MUT [2025]</title>
-  <style>
-    body {
-      background-color: rgb(196, 224, 235);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-      color: black;
-      text-align: left;
-      padding: 40px;
-    }
-    a {
-      text-decoration: none;
-      color: black;
-    }
-    figcaption {
-      margin-top: 6px;
-    }
-    .caption {
-      display: block;
-      font-size: 0.955rem;
-      font-weight: 300;
-      max-width: none;
-      line-height: 1.6;
-      margin-bottom: 1rem;
-    }
-    .caption-credits {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: #444;
-    }
-    .image-row {
-      display: flex;
-      gap: 1rem;
-      margin: 1rem 0;
-      flex-wrap: wrap;
-    }
-    .image-row img {
-      width: 65%;
-      max-width: 500px;
-      object-fit: cover;
-    }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MUT</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Ojuju:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
-
 <body>
-  <nav><a href="../pieces.html"> <u>← Back to Pieces</u></a></nav>
-  <h1>MUT [2025]</h1>
+  <main class="wrap">
 
-  <div style="display: flex; align-items: center; gap: 1.5rem; justify-content: center;">
-    <div style="display: flex; flex-direction: column;">
-      <video controls loop style="width: 100%; max-width: 800px;">
-        <source src="../mp4/mut.mp4" type="video/mp4">
-      </video>
-      <span class="caption-credits" style="margin-top: 0.4rem;"> MUMUTH, Graz
-        <br/>Carmen Pomet</span>
+    <header class="bio-header">
+      <nav class="top-nav">
+        <a href="../pieces.html">← back to pieces</a>
+      </nav>
+      <h1 class="work-title">MUT</h1>
+    </header>
+
+    <video class="work-video" controls src="../mp4/mut.mp4"></video>
+
+    <div class="bio-layout work-layout">
+      <p class="bio">
+        <strong>2025, interactive installation<br/>
+        MUT<br/>
+        MUMUTH, Graz (AT)</strong>
+        <br/><br/>
+        MUT is something between a machine and a body.
+        When a visitor comes close, infrared and ultrasonic sensors notice them, answering with spasms and contractions.
+        Small motors move its structure of silicone, flexible wires and inflatable parts.
+        <br/><br/>
+        The sound comes from the sculpture itself: contact microphones pick up the friction inside the material.
+        This sound is processed in real time, depending on what the sensors detect.
+        <br/><br/>
+      </p>
+        <figure class="bio-portrait">
+          <img src="../images/mut_above.png" alt="Image of the sculpture">
+          <img src="../images/mut1.png" alt="Image of the sculpture">
+          <figcaption style="text-align: left;">© Carmen Pomet</figcaption>
+        </figure>
     </div>
-  </div>
-
-  <br/>
-  <br/>
-
-  <div id='attribution' style='margin: 15px 0 5px 0'>
-    <div style='display:table-cell; width:100%;'>
-      <hr>
-      <br/>
-      <span class="caption">
-        <strong style="color: rgb(80, 70, 178); font-size: 1.2rem;;">MUT [2025]</strong>
-        is an interactive installation that operates at the threshold between machine and organism.
-        The work presents a body that does not imitate life, yet insists on being perceived as alive.
-        <i>What traces can evoke life?</i> The sculpture is activated by the proximity of a viewer,
-        responding with involuntary spasms, contractions and regular pulses. Movement emerges as a form
-        of resistance — hesitant, fragmented, and unstable.
-      </span>
-      <span class="caption">
-        Its structure consists of a semi-transparent membrane inhabited by silicone tentacles, flexible wires,
-        and inflatable elements. These components are set into motion by small motors and air-driven mechanisms,
-        producing shifting, non-repetitive patterns. The internal system remains partially exposed, emphasizing
-        a fragile, constructed corporeality rather than a seamless illusion of life. Subtle LED flickering
-        reinforces this unstable vitality. Contact microphones capture friction and micro-movements within
-        the material, amplifying an otherwise inaudible internal activity. What becomes audible is not a voice,
-        but a body under stress — contracting, stretching, and oscillating between movement and stillness.
-      </span>
-      <span class="caption">
-        The installation is governed by a microcontroller-based system that continuously processes environmental
-        input. A combination of infrared and ultrasonic sensors detects proximity and distance, triggering
-        threshold-based behaviours and stochastic timing processes. This results in a quasi-autonomous system
-        that never repeats itself, yet never fully stabilizes. MUT stages a liminal condition between life and
-        non-life, agency and automatism. It invites the viewer into an ambiguous encounter: the presence of a
-        body that reacts, but does not communicate; that moves, but does not act; that seems to live, yet
-        remains irreducibly artificial.
-      </span>
-      <br>
-      <div class="image-row">
-        <img src="../images/mut_above.png">
-        <img src="../images/mut1.png">
-      </div>
-    </div>
-  </div>
+  </main>
+  <script src="../js/script.js"></script>
 </body>
 </html>
+

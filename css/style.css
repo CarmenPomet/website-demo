@@ -407,9 +407,11 @@
   font-size: clamp(2.5rem, 7vw, 5.4rem);
 }
 
-.work-video {
-  width: 100%;
-  margin-bottom: 1rem;
+work-video {
+  display: block;
+  max-width: 100%;
+  max-height: 70vh;
+  margin: 0 auto 1rem;
 }
 
 .work-layout {
@@ -417,7 +419,7 @@
 }
 
 .work-layout .bio {
-  max-width: 70ch;
+  font-size: var(--fs-1);
 }
 
 /* ===== HOME: SOCIAL MEDIA ===== */
