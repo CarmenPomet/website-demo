@@ -58,18 +58,18 @@
     padding: var(--padt) var(--padx) var(--padb);
   }
 
-    header h1 a {
-      text-decoration: none;
-    }
+  header h1 a {
+    text-decoration: none;
+  }
 
-    header h1 a:hover {
-      text-decoration: none;
-      opacity: 0.8;
-    }
+  header h1 a:hover {
+    text-decoration: none;
+    opacity: 0.8;
+  }
     
   header {
     text-align: center;
-    margin-bottom: 1rem;
+    margin-bottom: 3rem;
   }
 
   h1 {
@@ -221,10 +221,6 @@
     height: 100%;
   }
 
-header {
-  text-align: center;
-  margin-bottom: 3rem;
-}
 
 .top-nav {
   margin-top: 1rem;
@@ -241,7 +237,10 @@ header {
 }
 
 /* ===== BIO ===== */
+
 .bio-layout {
+  background-color: white;
+  padding: 2rem;
   display: grid;
   color:#0d0d0d;
   grid-template-columns: 1fr 260px;
@@ -253,8 +252,14 @@ header {
 .bio {
   font-family: var(--font-mono);
   font-size: var(--fs-0);
-  line-height: 1.9;
-  letter-spacing: 0.02em;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  margin: 0;
+}
+
+.bio a {
+  color: deeppink;
+  text-decoration: underline;
 }
 
 .bio-portrait {
@@ -268,10 +273,11 @@ header {
 }
 
 .bio-portrait figcaption {
+  color: #0d0d0d;
   margin-top: 0.6rem;
   font-family: var(--font-mono);
   font-size: var(--fs-0);
-  opacity: 0.6;
+  opacity: 0.8;
   text-align: right;
 }
 
