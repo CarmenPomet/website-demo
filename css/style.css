@@ -329,78 +329,11 @@
   text-decoration: underline;
 }
 
-.events-table tbody tr:nth-child(10n+1)  { --i: 0; }
-.events-table tbody tr:nth-child(10n+2)  { --i: 1; }
-.events-table tbody tr:nth-child(10n+3)  { --i: 2; }
-.events-table tbody tr:nth-child(10n+4)  { --i: 3; }
-.events-table tbody tr:nth-child(10n+5)  { --i: 4; }
-.events-table tbody tr:nth-child(10n+6)  { --i: 5; }
-.events-table tbody tr:nth-child(10n+7)  { --i: 6; }
-.events-table tbody tr:nth-child(10n+8)  { --i: 7; }
-.events-table tbody tr:nth-child(10n+9)  { --i: 8; }
-.events-table tbody tr:nth-child(10n+10) { --i: 9; }
-
-.events-table tbody tr > * {
-  --t: calc(var(--i) / 9);
-  background-color: hsl(
-    calc(var(--h0) + (var(--h1) - var(--h0)) * var(--t)),
-    calc(var(--s0) + (var(--s1) - var(--s0)) * var(--t)),
-    calc(var(--l0) + (var(--l1) - var(--l0)) * var(--t))
-  );
-  color: var(--txt, #111);
-  padding: 10px 10px;
+.events-table td {
+  background-color: white;
+  color: #0d0d0d;
+  padding: 10px;
 }
-
-/* RED */
-.events-table tbody tr:nth-child(-n+10) {
-  --h0: 0;  --s0: 79%; --l0: 65%;
-  --h1: 0;  --s1: 58%; --l1: 79%;
-  --txt: #fff;
-}
-
-/* GREEN */
-.events-table tbody tr:nth-child(n+31):nth-child(-n+40) {
-  --h0: 148; --s0: 70%; --l0: 52%;
-  --h1: 148; --s1: 48%; --l1: 68%;
-  --txt: #fff;
-}
-/* BLUE */
-.events-table tbody tr:nth-child(n+41):nth-child(-n+50) {
-  --h0: 220; --s0: 78%; --l0: 55%;
-  --h1: 220; --s1: 56%; --l1: 71%;
-  --txt: #fff;
-}
-/* VIOLET */
-.events-table tbody tr:nth-child(n+51):nth-child(-n+60) {
-  --h0: 285; --s0: 72%; --l0: 50%;
-  --h1: 285; --s1: 50%; --l1: 66%;
-  --txt: #fff;
-}
-/* BLACK */
-.events-table tbody tr:nth-child(n+61):nth-child(-n+70) {
-  --h0: 0; --s0: 0%; --l0: 8%;
-  --h1: 0; --s1: 0%; --l1: 22%;
-  --txt: #fff;
-}
-/* BROWN */
-.events-table tbody tr:nth-child(n+71):nth-child(-n+80) {
-  --h0: 28; --s0: 63%; --l0: 36%;
-  --h1: 28; --s1: 42%; --l1: 52%;
-  --txt: #fff;
-}
-/* LIGHT BLUE */
-.events-table tbody tr:nth-child(n+81):nth-child(-n+90) {
-  --h0: 197; --s0: 80%; --l0: 60%;
-  --h1: 197; --s1: 58%; --l1: 76%;
-  --txt: #fff;
-}
-/* PINK */
-.events-table tbody tr:nth-child(n+91):nth-child(-n+99) {
-  --h0: 345; --s0: 78%; --l0: 64%;
-  --h1: 345; --s1: 56%; --l1: 80%;
-  --txt: #fff;
-}
-
 
 .col-date     { width: 18%; }
 .col-location { width: 27%; }
