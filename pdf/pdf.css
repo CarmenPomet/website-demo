@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap");
+
+body {
+  font-family: "Roboto Mono", Menlo, monospace;
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #0d0d0d;
+}
+
+h1 {
+  font-size: 20pt;
+  border: none;
+}
+
+a {
+  color: deeppink;
+}
