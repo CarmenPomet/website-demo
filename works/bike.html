@@ -1,98 +1,47 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Unlocking Electricity [2026]</title>
-  <style>
-    body {
-      background-color: rgb(197, 226, 133);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
-      Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-      color: rgb(12, 12, 12);
-      text-align: left;
-      padding: 40px;
-    }
-    a {
-      text-decoration: none;
-      color: black;
-    }
-    figcaption {
-      margin-top: 6px;
-    }
-    .caption {
-      display: block;
-      font-size: 0.955rem;
-      font-weight: 300;
-      max-width: none;
-      line-height: 1.6;
-      margin-bottom: 1rem;
-    }
-    .caption-credits {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: #444;
-    }
-    .image-row {
-      display: flex;
-      gap: 1rem;
-      margin: 1rem 0;
-      flex-wrap: wrap;
-    }
-    .image-row img {
-      width: 60%;
-      max-width: 500px;
-      object-fit: cover;
-    }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unlocking Electricity</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Ojuju:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
-
 <body>
-  <nav><a href="../pieces.html"> <u>← Back to Pieces</u></a></nav>
-  <h1>Unlocking Electricity [2026]</h1>
+  <main class="wrap">
 
-  <div style="display: flex; flex-direction: row; align-items: center; gap: 2rem;">
-    <div style="display: flex; flex-direction: column; gap: 0.4rem; flex-shrink: 0;">
-      <video controls style="width: 500px; max-width: 400px; display: block;">
-        <source src="../mp4/bike.mp4" type="video/mp4">
-      </video>
-      <span class="caption-credits"> ESC Kunstlabor, Graz (AT)
-        <br/>Carmen Pomet & Silvia Binda</span>
+    <header class="bio-header">
+      <nav class="top-nav">
+        <a href="../pieces.html">← back to pieces</a>
+      </nav>
+      <h1 class="work-title">UNLOCKING ELECTRICITY</h1>
+    </header>
+
+    <video class="work-video" controls src="../mp4/bike.mp4"></video>
+
+    <div class="bio-layout work-layout">
+      <p class="bio">
+        <strong>2026, sound installation<br/>
+        Unlocking Electricity<br/>
+        Together with Silvia Binda<br/>
+        esc medien kunst labor, Graz (AT)</strong>
+        <br/><br/>
+        This piece is the result of a resdidency at mur.at. The sound of the installaion was programmed in MicroPython by the residents.
+        The setup is designed to convert human physical activity in real time into electrical energy, reimagining a machine used
+        for transport conventionally as an interface for energy production.
+        <br/><br/>
+        Over the course of the residency, participants of the residency built their microcontroller assembling 3D-printed cases and small speakers to the microcontrollers.
+        <br/><br/>
+        The project asks: <i>how can an interactive kinetic artwork make us feel what it takes to generate energy, and reflect on how we use it?</i>
+        It follows Marije Baalman's idea of machines that "sense, move, and react to visitors" and transform energy from one form into another.
+        <figure class="bio-portrait">
+          <img src="../images/bike1.JPG" alt="Assamblage of an amp and a speaker">
+          <img src="../images/bike2.JPG" alt="Image of the bike">
+          <figcaption style="text-align: left;">© zlata zhidkova</figcaption>
+        </figure>
     </div>
-    <a href="https://www.youtube.com/watch?v=cPjUIAP9Mvg&t=1s" target="_blank" style="background-color: rgb(197, 226, 133); padding: 6px 14px; font-size: 1.75rem; text-transform: uppercase; letter-spacing: 0.1em; display: inline-block; white-space: nowrap; position: relative; z-index: 1;">
-      ▶ Full Version</a>
-  </div>
-
-  <br/>
-  <br/>
-
-  <div id='attribution' style='margin: 15px 0 5px 0'>
-    <div style='display:table-cell; width:100%;'>
-      <hr>
-      <br/>
-      <span class="caption">
-       <strong style="color: rgb(24, 24, 24); font-size: 1.2rem;">Unlocking Electricity [2026]</strong> 
-        is a collaborative kinetic sound installation developed by Carmen Pomet and Silvia Binda. It is designed to convert in real time human physical activity directly into electrical energy. The project re-imagines the bicycle, a machine traditionally used for transport, as a stationary kinetic interface for energy production. The bike serves as the kinetic input device and its rotational motion is converted into electrical current and stored in a battery bank used by a network of microcontrollers that generate PWM square waves. 
-      </span>
-      <span class="caption">
-        Our collaboration was developed during a one-week residency in December 2025, at <b>mur.at</b>, an association is based in Graz that "operates a local server farm, and is connected to the global network via ACOnet (the Austrian Research Network); a virtual, constantly expanding platform dedicated to the development and promotion of internet culture" (<a href="https://mur.at/"><u>mur.at</u></a>, accessed April 2026). Over the course of the week, participants of the residency built their microcontroller assembling 3D-printed cases and small speakers to the ESPs and coded basic MicroPython scripts to make the microcontrollers play personalised melodies, patterns, etc. The results formed part of the final installation, powered by a stationary bicycle operated by visitors to the exhibition.
-      </span>
-      <span class="caption">
-        Beyond its technical and collaborative dimensions, the project is grounded in a broader artistic research question: <i>How can the experience of energy generation be materialised through an interactive kinetic artwork to provoke reflection on contemporary energy ethics?</i> The question opens up the conceptual framework for our project by emphasising the idea of machine art and kinetic art as forms of interactive art, functioning as "machines that can sense, move, and react to visitors, or that create chain reactions by transforming energy from one representation into another" (Baalman, Composing Interactions, 2022).
-      </span>
-      <span class="caption">  
-        The project's significance lies in its articulation of collectivity, embodied action, and material technological production as intertwined modes of knowledge-making. Our project posits the embodied effort of power generation as a material critique of consumption, compelling the participant to renegotiate their relationship with energy as a collective and ethical responsibility.
-      </span>
-
-      <br>
-      <div class="image-row">
-        <img src="../images/bike1.JPG">
-        <img src="../images/bike2.JPG">
-        <img src="../images/bike3.JPG">
-        <img src="../images/bike4.JPG">
-      </div>
-      <p class="caption-credits">Photos: Zlata Zhidkova ©</p>
-    </div>
-  </div>
+  </main>
+  <script src="../js/script.js"></script>
 </body>
 </html>
+

@@ -412,6 +412,14 @@
   margin-bottom: 1rem;
 }
 
+.work-layout {
+  grid-template-columns: 1fr;
+}
+
+.work-layout .bio {
+  max-width: 70ch;
+}
+
 /* ===== HOME: SOCIAL MEDIA ===== */
 #sig {
   position: fixed;
