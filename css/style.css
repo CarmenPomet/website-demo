@@ -290,6 +290,19 @@
   }
 }
 
+.sheet {
+  background-color: white;
+  color: #0d0d0d;
+  padding: 2rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-0);
+}
+
+.sheet a {
+  color: deeppink;
+  text-decoration: underline;
+}
+
 /* ===== EVENTS TABLE ===== */
 .events-table {
   width: 100%;
@@ -387,4 +400,35 @@
 
 #sig a:active {
   color: rgb(228, 221, 221);
+}
+
+/* ===== WORKS ===== */
+.work-title {
+  font-size: clamp(2.5rem, 7vw, 5.4rem);
+}
+
+.work-video {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+/* ===== HOME: SOCIAL MEDIA ===== */
+#sig {
+  position: fixed;
+  bottom: 5rem;
+  left: 0;
+  right: 0;
+  text-align: center;
+  background-color: white;
+  color: #0d0d0d;
+  font-family: var(--font-mono);
+  font-size: var(--fs-0);
+}
+
+#sig p {
+  margin: 0.3rem 0;
+}
+
+#sig a {
+  color: deeppink;
 }

@@ -1,105 +1,51 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Mirror of Wounds [2024]</title>
-  <style>
-    body {
-      background-color: rgb(239, 189, 197);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-      color: black;
-      text-align: left;
-      padding: 40px;
-    }
-    a {
-      text-decoration: none;
-      color: black;
-    }
-    figcaption {
-      margin-top: 6px;
-    }
-    .caption {
-      display: block;
-      font-size: 0.955rem;
-      font-weight: 300;
-      max-width: none;
-      line-height: 1.6;
-      margin-bottom: 1rem;
-    }
-    .caption-credits {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: #444;
-    }
-    .image-row {
-      display: flex;
-      gap: 1rem;
-      margin: 1rem 0;
-      flex-wrap: wrap;
-    }
-    .image-row img {
-      width: 80%;
-      max-width: 500px;
-      object-fit: cover;
-    }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mirror of Wounds</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Ojuju:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
-
 <body>
-  <nav><a href="../pieces.html"> <u>← Back to Pieces</u></a></nav>
-  <h1>Mirror of Wounds [2024]</h1>
+  <main class="wrap">
 
-   <div style="display: flex; align-items: center; gap: 1.5rem; justify-content: center;">
-    <div style="display: flex; flex-direction: column;">
-      <video controls style="width: 100%; max-width: 800px;">
-        <source src="../mp4/mirrors.mp4" type="video/mp4">
-      </video>
-      <span class="caption-credits" style="margin-top: 0.4rem;"> HKB, Bern (CH)
-        <br/>Feminist Noise Collective </span>
+    <header class="bio-header">
+      <nav class="top-nav">
+        <a href="../pieces.html">← back to pieces</a>
+      </nav>
+      <h1 class="work-title">MIRROR OF WOUNDS</h1>
+    </header>
+
+    <video class="work-video" controls src="../mp4/mirrors.mp4"></video>
+
+    <div class="bio-layout">
+      <p class="bio">
+        <strong>2023–2024, collective performance<br/>
+        Feminist Noise Collective <br>
+        With Zoi Argyriou, Anna von Arx, Aleksandra Jopek and Carmen Pomet<br/>
+        HKB, Bern (CH) </strong>
+        <br/><br/>
+        <i>Mirror of Wounds</i> brings together sound, text, light, video and theatrical elements as equal parts of one performance.
+        Classical instruments are extended into a hybrid sound environment.
+        <br/><br/>
+        The piece looks at the expectations placed on women's bodies and identities, in society and in the music field.
+        It asks how these norms shape artistic practice, visibility and perception, above all in male-dominated musical contexts.
+        <br/><br/>
+        There is no fixed score. The performance grows out of collective decisions, so that individual voices can coexist without hierarchy.
+        <br/><br/>
+        Funded by the Ammann-Falb scholarship.
+        <br/><br/>
+        <a href="https://www.youtube.com/watch?v=2Na5SMVzjYM" target="_blank">Watch full trailer</a>
+      </p>
+
+      <figure class="bio-portrait">
+        <img src="../images/MoW.png" alt="The collective on stage">
+        <figcaption style="text-align: left;">© Erwin Fonseca</figcaption>
+      </figure>
     </div>
-    <a href="https://www.youtube.com/watch?v=2Na5SMVzjYM" target="_blank" style="background-color: rgb(163, 122, 178));
-    padding: 6px 14px; font-size: 1.75rem; text-transform: uppercase; letter-spacing: 0.1em; display: inline-block; white-space: nowrap;">
-      ▶ Full Version</a>
-  </div>
 
-  <br/>
-  <br/>
-
-  <div id='attribution' style='margin: 15px 0 5px 0'>
-    <div style='display:table-cell; width:100%;'>
-      <hr>
-      <br/>
-      <span class="caption">
-        <strong style="color: rgb(24, 24, 24); font-size: 1.2rem;">Mirror of Wounds[2023-2024]</strong>
-        founded by the Ammann-Falb scholarship, expands the sonic and perceptual boundaries of classical instrumentation to create
-        a hybrid, continuously evolving sound environment. 
-      </span>
-       <span class="caption">
-       Text, light, theatrical elements, and video are integrated as equal components,
-       forming a layered performative space that initiates a collective inquiry into the
-       expectations placed on women’s bodies and identities within society and the music
-       field. The piece addresses how these norms shape artistic practice, visibility,
-       and perception -particularly within historically male-dominated musical contexts.
-      </span>
-      <span class="caption">
-        Developed through a collaborative and non-hierarchical process, the work prioritizes
-        shared authorship. Rather than following a fixed score, the performance evolves
-        through collective decision-making, allowing individual voices to coexist within
-        a structure that resists hierarchy and enables new forms of collective, non-hierarchical presence.
-      </span>
-      <br>
-      <div class="image-row">
-      
-        <img src="../images/MoW_2.11.1.png">
-        <img src="../images/MoW_2.26.1.png">
-        <img src="../images/MoW_2.28.1.png">
-        <img src="../images/MoW_2.32.1.png">
-        <img src="../images/MoW_2.4.1.png">
-        <img src="../images/MoW_2.7.1.png">
-      </div>
-      <p class="caption-credits">Photos: Erwin Fonseca (La Pataconera) ©</p>
-    </div>
-  </div>
+  </main>
+  <script src="../js/script.js"></script>
 </body>
 </html>
