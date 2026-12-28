@@ -304,6 +304,7 @@
 }
 
 /* ===== EVENTS TABLE ===== */
+
 .events-table {
   width: 100%;
   border-collapse: separate;
@@ -369,7 +370,8 @@
   .events-table tbody tr > *:first-child,
   .events-table tbody tr > *:last-child { border-radius: 0; }
   .events-table td {
-    padding: 40px 20px 40px 110px;
+    padding: 0.5rem 1rem;
+    box-sizing: border-box;
     text-align: left;
     position: relative;
     white-space: normal !important;

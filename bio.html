@@ -146,6 +146,8 @@
     if (path)
       path.remove();
     size = view.bounds.size * [2, 1];
+    values.amount = Math.max(8, Math.min(30, Math.round(size.width / 90)));
+    path = createPath(0.1);
     path = createPath(0.1);
   }
 
